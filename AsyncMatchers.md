@@ -1,0 +1,1 @@
+Matchers that's cases are evaluated asynchronously. This can be interesting when waiting for matching on a result of an IO operation.
